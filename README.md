@@ -2,7 +2,7 @@
 
 Site de uma marca de sneakers inspirada na cultura urbana. Apresenta uma seleção de tênis com imagens e preços, além de páginas sobre a marca, vídeos, contato e oportunidades de trabalho.
 
-**Acesse:** https://lucacoxta.github.io/ProjetoSiteFrontEnd/
+**Acesse:** https://lucacoxta.github.io/him-sneakers/
 
 ![Página inicial da loja HIM! Sneakers](docs/preview.jpg)
 
@@ -33,7 +33,7 @@ Site de uma marca de sneakers inspirada na cultura urbana. Apresenta uma seleç�
 ## Como rodar
 
 ```bash
-git clone https://github.com/lucacoxta/ProjetoSiteFrontEnd.git
+git clone https://github.com/lucacoxta/him-sneakers.git
 ```
 
 Depois, abra o `index.html` no navegador.
