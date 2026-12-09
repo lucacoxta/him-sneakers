@@ -1,45 +1,128 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>História - HIM! Sneakers</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>História | HIM! Sneakers</title>
+  <meta name="description" content="A história da HIM! Sneakers, marca criada por Lucas Costa.">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta property="og:title" content="História | HIM! Sneakers">
+  <meta property="og:description" content="A história da HIM! Sneakers, marca criada por Lucas Costa.">
+  <meta property="og:image" content="https://lucacoxta.github.io/him-sneakers/docs/preview.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header>
-  <img src="img/HIM!.png" alt="Logo HIGH" class="logo" />
-  <nav class="top-menu">
-    <a href="index.html">Loja</a>
-      <a href="videos.html">Vídeos</a>
-      <a href="quem-somos.html">Contato</a>
-      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
-      <a href="historia.html">História</a>
-  </nav>
-</header>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <p class="notice">Projeto de estudo: a HIM! é uma loja fictícia e nenhuma compra é realizada de verdade.</p>
 
-  <main class="contact-page">
-  <h2>História</h2>
-  <p class="email-link">
-  A <strong>HIM! Sneakers</strong> nasceu da fusão entre estilo, atitude e liberdade de expressão. Criada por <strong>Lucas Costa</strong>, a loja surgiu com um propósito claro: ir além da moda e oferecer uma experiência onde cada par de tênis carrega uma história, uma vibe, um jeito único de ser.<br><br>
+  <header class="header">
+    <div class="container header__bar">
+      <a href="index.html" class="logo" aria-label="HIM! Sneakers, página inicial"><img src="img/logo-him.png" alt="HIM!" width="96" height="40"></a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Loja</a>
+        <a href="videos.html">Vídeos</a>
+        <a href="historia.html" class="is-active" aria-current="page">História</a>
+        <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+        <a href="quem-somos.html">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <i class="fa-solid fa-bag-shopping"></i><span class="count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-  Desde pequeno, Lucas não via os sneakers só como parte do visual — eles eram uma extensão de quem ele era. Cada par contava uma história, marcava um momento. Influenciado pela cultura de rua, pelas letras intensas do rock alternativo e pelas madrugadas com os amigos, ele decidiu criar algo que representasse tudo isso: uma marca feita pra quem vive com atitude.<br><br>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Nossa história</p>
+        <h1>Mais que tênis, <em>um manifesto.</em></h1>
+        <p>A HIM! nasceu da mistura entre estilo, atitude e liberdade de expressão.</p>
+      </div>
+    </section>
+    <section class="section section--top0">
+      <div class="container story">
+        <div class="story__text reveal">
+          <p>A <b>HIM! Sneakers</b> foi criada por <b>Lucas Costa</b> com um propósito claro: ir além da moda e oferecer uma experiência em que cada par de tênis carrega uma história, uma vibe, um jeito único de ser.</p>
+          <p>Desde pequeno, Lucas não via os sneakers só como parte do visual. Eles eram uma extensão de quem ele era: cada par contava uma história e marcava um momento. Influenciado pela cultura de rua, pelas letras intensas do rock alternativo e pelas madrugadas com os amigos, ele decidiu criar algo que representasse tudo isso.</p>
+          <p><b>HIM!</b> é mais do que um nome. É sobre quem quebra regras, cria o próprio caminho e se expressa do seu jeito. Cada detalhe do site carrega essa energia: crua, livre e original.</p>
+          <p>Estamos só começando, mas já sabemos aonde queremos chegar: conectar pessoas pela cultura, contar histórias que inspiram e fazer barulho no universo sneakerhead.</p>
+          <p class="story__sign">Bem-vindo à HIM! Aqui, estilo é atitude.</p>
+        </div>
+        <div class="story__values">
+          <div class="reveal"><span>01</span><h3>Atitude</h3><p>Cada par escolhido pelo que representa, não só pela tendência.</p></div>
+          <div class="reveal"><span>02</span><h3>Cultura</h3><p>Rua, música e skate como inspiração.</p></div>
+          <div class="reveal"><span>03</span><h3>Comunidade</h3><p>Uma marca feita para quem vive o movimento.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  <strong>HIM!</strong> é mais do que um nome — é um manifesto. É sobre quem quebra regras, cria o próprio caminho e se expressa do seu jeito. Cada detalhe do site, do visual ao som, carrega essa energia: crua, livre e original.<br><br>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-him.png" alt="HIM!" width="120" height="50" loading="lazy">
+        <p>Sneakers para quem vive com atitude.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <ul>
+          <li><a href="index.html#catalogo">Todos os tênis</a></li>
+          <li><a href="produto.html?id=air-force-1">Air Force 1</a></li>
+          <li><a href="produto.html?id=dunk-low-panda">Dunk Low Panda</a></li>
+          <li><a href="videos.html">Vídeos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>A marca</h3>
+        <ul>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li>
+          <li><a href="quem-somos.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/lucacoxta/him-sneakers" target="_blank" rel="noopener noreferrer" aria-label="Código no GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> HIM! Sneakers · loja fictícia criada para estudo</span>
+      <span>Desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas da Costa Ferreira</a></span>
+    </div>
+  </footer>
 
-  Estamos só começando, mas já sabemos onde queremos chegar: conectar pessoas através da cultura, contar histórias que inspiram e fazer barulho no universo sneakerhead.<br><br>
+  <aside class="cart" id="carrinho" aria-hidden="true" aria-label="Carrinho">
+    <div class="cart__backdrop" data-close-cart></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Seu carrinho</h2>
+        <button type="button" class="icon-btn cart__close" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <ul class="cart__list" id="carrinho-lista"></ul>
+      <footer class="cart__foot">
+        <div class="cart__total"><span>Total</span><strong id="carrinho-total">R$ 0,00</strong></div>
+        <button type="button" class="btn btn--dark btn--full" id="carrinho-finalizar">Finalizar compra</button>
+        <p class="cart__aviso" id="carrinho-aviso" hidden>Esta é uma loja fictícia, feita como projeto de estudo. Nenhuma compra é realizada.</p>
+      </footer>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  Bem-vindo à <strong>HIM!</strong> — aqui, estilo é atitude. E você é parte dessa revolução.
-</p>
-
-
-</main>
-
-
-  <footer>
-  <p><a href="#top" class="back-to-top">Ir para o topo ↑</a></p>
-  <p><strong>Desenvolvido por Lucas da Costa Ferreira - 2025</strong></p>
-  <p>© 2025 Lucas da Costa Ferreira. Todos os direitos reservados.</p>
-</footer>
+  <script src="js/produtos.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

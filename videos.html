@@ -1,53 +1,138 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Vídeos - HIM!®</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vídeos | HIM! Sneakers</title>
+  <meta name="description" content="Vídeos dos tênis mais procurados da HIM! Sneakers.">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta property="og:title" content="Vídeos | HIM! Sneakers">
+  <meta property="og:description" content="Vídeos dos tênis mais procurados da HIM! Sneakers.">
+  <meta property="og:image" content="https://lucacoxta.github.io/him-sneakers/docs/preview.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header>
-    <img src="img/HIM!.png" alt="Logo HIGH" class="logo" />
-    <nav class="top-menu">
-      <a href="index.html">Loja</a>
-      <a href="videos.html">Vídeos</a>
-      <a href="quem-somos.html">Contato</a>
-      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
-      <a href="historia.html">História</a>
-    </nav>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <p class="notice">Projeto de estudo: a HIM! é uma loja fictícia e nenhuma compra é realizada de verdade.</p>
+
+  <header class="header">
+    <div class="container header__bar">
+      <a href="index.html" class="logo" aria-label="HIM! Sneakers, página inicial"><img src="img/logo-him.png" alt="HIM!" width="96" height="40"></a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Loja</a>
+        <a href="videos.html" class="is-active" aria-current="page">Vídeos</a>
+        <a href="historia.html">História</a>
+        <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+        <a href="quem-somos.html">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <i class="fa-solid fa-bag-shopping"></i><span class="count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
- <main>
-  <section class="produtos">
-    <div class="produto">
-        <img src="img/Nike Air Force 1.gif" alt="Air Force 1 Promo">
-      </a>
-      <h3>Air Force 1 Promo</h3>
-    </div>
-    <div class="produto">
-        <img src="img/Air Jordan 1 Retro High OG.gif" alt="Jordan 1 High OG Promo">
-      </a>
-      <h3>Air Jordan 1 High OG Promo</h3>
-    </div>
-    <div class="produto">
-        <img src="img/Air Jordan 5 Retro.gif" alt="Jordan 5 Retro Promo">
-      </a>
-      <h3>Air Jordan 5 Retro</h3>
-    </div>
-    <div class="produto">
-        <img src="img/Adidas Yeezy Boost 350 V2.gif" alt="Adidas Yeezy Launch Promo">
-      </a>
-      <h3>Adidas Yeezy Boost 350 V2</h3>
-    </div>
-  </section>
-</main>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Em movimento</p>
+        <h1>Vídeos</h1>
+        <p>Os modelos mais procurados, em ação. Os vídeos tocam quando aparecem na tela.</p>
+      </div>
+    </section>
+    <section class="section section--top0">
+      <div class="container videos">
+        <article class="video reveal">
+          <video src="img/videos/air-force-1.mp4" poster="img/videos/air-force-1.jpg" muted loop playsinline preload="none" aria-label="Vídeo do Nike Air Force 1"></video>
+          <div class="video__body"><h3>Nike Air Force 1</h3><a class="link" href="produto.html?id=air-force-1">Ver produto <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="video reveal">
+          <video src="img/videos/air-jordan-1.mp4" poster="img/videos/air-jordan-1.jpg" muted loop playsinline preload="none" aria-label="Vídeo do Air Jordan 1 Retro High OG"></video>
+          <div class="video__body"><h3>Air Jordan 1 Retro High OG</h3><a class="link" href="produto.html?id=air-jordan-1-high">Ver produto <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="video reveal">
+          <video src="img/videos/air-jordan-5.mp4" poster="img/videos/air-jordan-5.jpg" muted loop playsinline preload="none" aria-label="Vídeo do Air Jordan 5 Retro"></video>
+          <div class="video__body"><h3>Air Jordan 5 Retro</h3><a class="link" href="produto.html?id=air-jordan-5-og">Ver produto <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+        <article class="video reveal">
+          <video src="img/videos/yeezy-350.mp4" poster="img/videos/yeezy-350.jpg" muted loop playsinline preload="none" aria-label="Vídeo do Adidas Yeezy Boost 350 V2"></video>
+          <div class="video__body"><h3>Adidas Yeezy Boost 350 V2</h3><a class="link" href="produto.html?id=yeezy-350-beluga">Ver produto <i class="fa-solid fa-arrow-right"></i></a></div>
+        </article>
+      </div>
+      <p class="container credit">Vídeos de terceiros, usados apenas como referência visual neste projeto de estudo.</p>
+    </section>
+    <script>
+      // Toca cada vídeo só quando ele está visível
+      const vio = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: 0.4 });
+      document.querySelectorAll("video").forEach((v) => vio.observe(v));
+    </script>
+  </main>
 
- <footer>
-  <p><a href="#top" class="back-to-top">Ir para o topo ↑</a></p>
-  <p><strong>Desenvolvido por Lucas da Costa Ferreira - 2025</strong></p>
-  <p>© 2025 Lucas da Costa Ferreira. Todos os direitos reservados.</p>
-</footer>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-him.png" alt="HIM!" width="120" height="50" loading="lazy">
+        <p>Sneakers para quem vive com atitude.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <ul>
+          <li><a href="index.html#catalogo">Todos os tênis</a></li>
+          <li><a href="produto.html?id=air-force-1">Air Force 1</a></li>
+          <li><a href="produto.html?id=dunk-low-panda">Dunk Low Panda</a></li>
+          <li><a href="videos.html">Vídeos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>A marca</h3>
+        <ul>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li>
+          <li><a href="quem-somos.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/lucacoxta/him-sneakers" target="_blank" rel="noopener noreferrer" aria-label="Código no GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> HIM! Sneakers · loja fictícia criada para estudo</span>
+      <span>Desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas da Costa Ferreira</a></span>
+    </div>
+  </footer>
 
+  <aside class="cart" id="carrinho" aria-hidden="true" aria-label="Carrinho">
+    <div class="cart__backdrop" data-close-cart></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Seu carrinho</h2>
+        <button type="button" class="icon-btn cart__close" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <ul class="cart__list" id="carrinho-lista"></ul>
+      <footer class="cart__foot">
+        <div class="cart__total"><span>Total</span><strong id="carrinho-total">R$ 0,00</strong></div>
+        <button type="button" class="btn btn--dark btn--full" id="carrinho-finalizar">Finalizar compra</button>
+        <p class="cart__aviso" id="carrinho-aviso" hidden>Esta é uma loja fictícia, feita como projeto de estudo. Nenhuma compra é realizada.</p>
+      </footer>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/produtos.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

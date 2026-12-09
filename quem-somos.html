@@ -1,58 +1,136 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contato - HIM!®</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | HIM! Sneakers</title>
+  <meta name="description" content="Fale com a HIM! Sneakers.">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta property="og:title" content="Contato | HIM! Sneakers">
+  <meta property="og:description" content="Fale com a HIM! Sneakers.">
+  <meta property="og:image" content="https://lucacoxta.github.io/him-sneakers/docs/preview.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header>
-    <img src="img/HIM!.png" alt="Logo HIGH" class="logo" />
-    <nav class="top-menu">
-      <a href="index.html">Loja</a>
-      <a href="videos.html">Vídeos</a>
-      <a href="quem-somos.html">Contato</a>
-      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
-      <a href="historia.html">História</a>
-    </nav>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <p class="notice">Projeto de estudo: a HIM! é uma loja fictícia e nenhuma compra é realizada de verdade.</p>
+
+  <header class="header">
+    <div class="container header__bar">
+      <a href="index.html" class="logo" aria-label="HIM! Sneakers, página inicial"><img src="img/logo-him.png" alt="HIM!" width="96" height="40"></a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Loja</a>
+        <a href="videos.html">Vídeos</a>
+        <a href="historia.html">História</a>
+        <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+        <a href="quem-somos.html" class="is-active" aria-current="page">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <i class="fa-solid fa-bag-shopping"></i><span class="count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <<main class="contact-page">
-  <h2>Quem Somos</h2>
-  <p><strong>A HIM!</strong> é mais do que uma loja — é um movimento. Um espaço onde estilo, atitude e cultura urbana se encontram e viram expressão pessoal.</p>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Fale com a gente</p>
+        <h1>Contato</h1>
+        <p>A HIM! é mais do que uma loja, é um movimento. Dúvidas, trocas ou parcerias? Manda mensagem.</p>
+      </div>
+    </section>
+    <section class="section section--top0">
+      <div class="container two">
+        <div class="reveal">
+          <ul class="channels">
+            <li><i class="fa-solid fa-globe"></i><div><strong>Atendimento</strong><span>Loja online · todo o Brasil</span></div></li>
+            <li><i class="fa-solid fa-clock"></i><div><strong>Horário</strong><span>Segunda a sexta, das 9h às 18h</span></div></li>
+            <li><i class="fa-brands fa-instagram"></i><div><strong>Instagram</strong><a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer">@luca.coxta</a></div></li>
+            <li><i class="fa-brands fa-tiktok"></i><div><strong>TikTok</strong><a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer">@luca.coxta</a></div></li>
+          </ul>
+          <p class="quote-line">Na HIM!, você não segue tendências. Você cria as suas.</p>
+        </div>
+        <form class="form reveal" data-simulado novalidate>
+          <h2 class="h-small">Mande uma mensagem</h2>
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+          <label>Assunto
+            <select name="assunto"><option>Dúvida sobre um produto</option><option>Troca ou devolução</option><option>Parcerias</option><option>Outro assunto</option></select>
+          </label>
+          <label>Mensagem<textarea name="mensagem" rows="5" required></textarea></label>
+          <button class="btn btn--dark" type="submit">Enviar mensagem</button>
+          <p class="form__note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-  <h3>Contato Presencial</h3>
-  <p>Rua dos Alfeneiros, nº 4 — Little Whinging<br />Surrey, Inglaterra</p>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-him.png" alt="HIM!" width="120" height="50" loading="lazy">
+        <p>Sneakers para quem vive com atitude.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <ul>
+          <li><a href="index.html#catalogo">Todos os tênis</a></li>
+          <li><a href="produto.html?id=air-force-1">Air Force 1</a></li>
+          <li><a href="produto.html?id=dunk-low-panda">Dunk Low Panda</a></li>
+          <li><a href="videos.html">Vídeos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>A marca</h3>
+        <ul>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li>
+          <li><a href="quem-somos.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/lucacoxta/him-sneakers" target="_blank" rel="noopener noreferrer" aria-label="Código no GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> HIM! Sneakers · loja fictícia criada para estudo</span>
+      <span>Desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas da Costa Ferreira</a></span>
+    </div>
+  </footer>
 
-  <h3>Email</h3>
-  <p><a href="mailto:contato@himcompany.com" class="email-link">contato@himcompany.com</a></p>
+  <aside class="cart" id="carrinho" aria-hidden="true" aria-label="Carrinho">
+    <div class="cart__backdrop" data-close-cart></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Seu carrinho</h2>
+        <button type="button" class="icon-btn cart__close" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <ul class="cart__list" id="carrinho-lista"></ul>
+      <footer class="cart__foot">
+        <div class="cart__total"><span>Total</span><strong id="carrinho-total">R$ 0,00</strong></div>
+        <button type="button" class="btn btn--dark btn--full" id="carrinho-finalizar">Finalizar compra</button>
+        <p class="cart__aviso" id="carrinho-aviso" hidden>Esta é uma loja fictícia, feita como projeto de estudo. Nenhuma compra é realizada.</p>
+      </footer>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <h3>Redes Sociais</h3>
-  <p>
-    <a href="https://www.instagram.com/luca.coxta/" target="_blank" class="email-link">
-      <i class="fab fa-instagram"></i> Instagram
-    </a><br />
-    <a href="https://www.tiktok.com/@luca.coxta" target="_blank" class="email-link">
-      <i class="fab fa-tiktok"></i> TikTok
-    </a><br />
-    <a href="https://www.twitter.com/him_sneakers" target="_blank" class="email-link">
-      <i class="fab fa-twitter"></i> Twitter / X
-    </a>
-  </p>
-
-  <p style="margin-top: 30px; font-weight: bold; text-align: center;">
-    Na <strong>HIM!</strong>, você não segue tendências — você cria as suas.
-  </p>
-</main>
-
-
-
-   <footer>
-  <p><a href="#top" class="back-to-top">Ir para o topo ↑</a></p>
-  <p><strong>Desenvolvido por Lucas da Costa Ferreira - 2025</strong></p>
-  <p>© 2025 Lucas da Costa Ferreira. Todos os direitos reservados.</p>
-</footer>
+  <script src="js/produtos.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

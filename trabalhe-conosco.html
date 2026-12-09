@@ -1,39 +1,137 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Trabalhe Conosco - HIM! Sneakers</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabalhe conosco | HIM! Sneakers</title>
+  <meta name="description" content="Faça parte do time da HIM! Sneakers.">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta property="og:title" content="Trabalhe conosco | HIM! Sneakers">
+  <meta property="og:description" content="Faça parte do time da HIM! Sneakers.">
+  <meta property="og:image" content="https://lucacoxta.github.io/him-sneakers/docs/preview.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header>
-  <img src="img/HIM!.png" alt="Logo HIGH" class="logo" />
-  <nav class="top-menu">
-    <a href="index.html">Loja</a>
-      <a href="videos.html">Vídeos</a>
-      <a href="quem-somos.html">Contato</a>
-      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
-      <a href="historia.html">História</a>
-  </nav>
-</header>
-  <main class="contact-page">
-    <h2>Trabalhe Conosco</h2>
-  <p class="email-link">
-  Aqui na <strong>HIM!</strong>, acreditamos que criatividade, autenticidade e atitude movem o mundo. Estamos em busca de pessoas que respirem cultura, se expressem com coragem e queiram crescer junto com uma marca que quebra padrões.<br><br>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <p class="notice">Projeto de estudo: a HIM! é uma loja fictícia e nenhuma compra é realizada de verdade.</p>
 
-  Curte moda, vive o movimento urbano e quer fazer parte de algo real? Então manda seu currículo pra gente:<br><br>
-  <a href="mailto:vagas@himcompany.com" class="email-link">vagas@himcompany.com</a><br><br>
+  <header class="header">
+    <div class="container header__bar">
+      <a href="index.html" class="logo" aria-label="HIM! Sneakers, página inicial"><img src="img/logo-him.png" alt="HIM!" width="96" height="40"></a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Loja</a>
+        <a href="videos.html">Vídeos</a>
+        <a href="historia.html">História</a>
+        <a href="trabalhe-conosco.html" class="is-active" aria-current="page">Trabalhe conosco</a>
+        <a href="quem-somos.html">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <i class="fa-solid fa-bag-shopping"></i><span class="count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-  Bora construir essa história juntos. Porque aqui, ninguém caminha sozinho.
-  </p>
-
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Carreiras</p>
+        <h1>Trabalhe <em>conosco</em></h1>
+        <p>Procuramos pessoas que respiram cultura, se expressam com coragem e querem crescer com uma marca que quebra padrões.</p>
+      </div>
+    </section>
+    <section class="section section--top0">
+      <div class="container two">
+        <div class="reveal">
+          <h2 class="h-small">Áreas em que a gente cresce</h2>
+          <ul class="areas">
+            <li><i class="fa-solid fa-store"></i> Atendimento e vendas</li>
+            <li><i class="fa-solid fa-camera"></i> Conteúdo e redes sociais</li>
+            <li><i class="fa-solid fa-boxes-stacked"></i> Estoque e logística</li>
+            <li><i class="fa-solid fa-code"></i> Tecnologia e e-commerce</li>
+          </ul>
+          <p class="muted">Bora construir essa história juntos. Aqui, ninguém caminha sozinho.</p>
+        </div>
+        <form class="form reveal" data-simulado novalidate>
+          <h2 class="h-small">Mande seu perfil</h2>
+          <label>Nome<input name="nome" required autocomplete="name"></label>
+          <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+          <label>Área de interesse
+            <select name="area"><option>Atendimento e vendas</option><option>Conteúdo e redes sociais</option><option>Estoque e logística</option><option>Tecnologia e e-commerce</option></select>
+          </label>
+          <label>Conte um pouco sobre você<textarea name="sobre" rows="4" required></textarea></label>
+          <button class="btn btn--dark" type="submit">Enviar</button>
+          <p class="form__note" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <footer>
-  <p><a href="#top" class="back-to-top">Ir para o topo ↑</a></p>
-  <p><strong>Desenvolvido por Lucas da Costa Ferreira - 2025</strong></p>
-  <p>© 2025 Lucas da Costa Ferreira. Todos os direitos reservados.</p>
-</footer>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-him.png" alt="HIM!" width="120" height="50" loading="lazy">
+        <p>Sneakers para quem vive com atitude.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <ul>
+          <li><a href="index.html#catalogo">Todos os tênis</a></li>
+          <li><a href="produto.html?id=air-force-1">Air Force 1</a></li>
+          <li><a href="produto.html?id=dunk-low-panda">Dunk Low Panda</a></li>
+          <li><a href="videos.html">Vídeos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>A marca</h3>
+        <ul>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li>
+          <li><a href="quem-somos.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/lucacoxta/him-sneakers" target="_blank" rel="noopener noreferrer" aria-label="Código no GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> HIM! Sneakers · loja fictícia criada para estudo</span>
+      <span>Desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas da Costa Ferreira</a></span>
+    </div>
+  </footer>
+
+  <aside class="cart" id="carrinho" aria-hidden="true" aria-label="Carrinho">
+    <div class="cart__backdrop" data-close-cart></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Seu carrinho</h2>
+        <button type="button" class="icon-btn cart__close" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <ul class="cart__list" id="carrinho-lista"></ul>
+      <footer class="cart__foot">
+        <div class="cart__total"><span>Total</span><strong id="carrinho-total">R$ 0,00</strong></div>
+        <button type="button" class="btn btn--dark btn--full" id="carrinho-finalizar">Finalizar compra</button>
+        <p class="cart__aviso" id="carrinho-aviso" hidden>Esta é uma loja fictícia, feita como projeto de estudo. Nenhuma compra é realizada.</p>
+      </footer>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/produtos.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>

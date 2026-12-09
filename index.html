@@ -1,78 +1,174 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HIM!® — Crie sua própria regra, domine seu mundo</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIM! Sneakers</title>
+  <meta name="description" content="HIM! Sneakers: loja fictícia de tênis inspirada na cultura urbana, com Nike, Jordan, Adidas e New Balance.">
+  <meta name="theme-color" content="#f4f3ee">
+  <meta property="og:title" content="HIM! Sneakers">
+  <meta property="og:description" content="HIM! Sneakers: loja fictícia de tênis inspirada na cultura urbana, com Nike, Jordan, Adidas e New Balance.">
+  <meta property="og:image" content="https://lucacoxta.github.io/him-sneakers/docs/preview.jpg">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header>
-    <img src="img/HIM!.png" alt="Logo HIGH" class="logo" />
-    <nav class="top-menu">
-      <a href="index.html">Loja</a>
-      <a href="videos.html">Vídeos</a>
-      <a href="quem-somos.html">Contato</a>
-      <a href="trabalhe-conosco.html">Trabalhe Conosco</a>
-      <a href="historia.html">História</a>
-    </nav> 
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <p class="notice">Projeto de estudo: a HIM! é uma loja fictícia e nenhuma compra é realizada de verdade.</p>
+
+  <header class="header">
+    <div class="container header__bar">
+      <a href="index.html" class="logo" aria-label="HIM! Sneakers, página inicial"><img src="img/logo-him.png" alt="HIM!" width="96" height="40"></a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html" class="is-active" aria-current="page">Loja</a>
+        <a href="videos.html">Vídeos</a>
+        <a href="historia.html">História</a>
+        <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+        <a href="quem-somos.html">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <i class="fa-solid fa-bag-shopping"></i><span class="count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="produtos">
-      <!-- Primeira fileira -->
-      <a href="produto-airforce1.html" class="produto">
-        <img src="img/air-force-1__1_-removebg-preview.png" alt="Sneaker 1" />
-        <h3>Nike Air Force 1 "07 Masculino</h3>
-        <p>R$ 759,99</p>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Nova coleção · 2026</p>
+          <h1>Estilo é <em>atitude.</em></h1>
+          <p class="hero__lead">Sneakers selecionados para quem vive a cultura de rua. Clássicos, raros e os modelos que todo mundo quer.</p>
+          <div class="actions">
+            <a href="#catalogo" class="btn btn--dark">Ver coleção</a>
+            <a href="produto.html?id=air-force-1" class="btn btn--line">Air Force 1 '07</a>
+          </div>
+        </div>
+        <a href="produto.html?id=air-force-1" class="hero__shoe" aria-label="Ver Nike Air Force 1 '07">
+          <span class="hero__word" aria-hidden="true">HIM!</span>
+          <img src="img/produtos/air-force-1.png" alt="Nike Air Force 1 '07 branco" width="800" height="400">
+          <span class="hero__tag">Nike Air Force 1 '07 <strong>R$ 759,99</strong></span>
         </a>
+      </div>
+    </section>
 
-      <div class="produto">
-        <img src="img/Air-Jordan-1-High-OG-Nike-removebg-preview.png" alt="Sneaker 2" />
-        <h3>Air Jordan 1 Retro High Masculino</h3>
-        <p>R$ 1.299,99</p>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Nike</span><span>Jordan</span><span>Adidas</span><span>New Balance</span><span>Frete grátis acima de R$ 499</span><span>10x sem juros</span>
+        <span>Nike</span><span>Jordan</span><span>Adidas</span><span>New Balance</span><span>Frete grátis acima de R$ 499</span><span>10x sem juros</span>
       </div>
+    </div>
 
-      <div class="produto">
-        <img src="img/Air Jordan 5 Retro Og.png" alt="Sneaker 3" />
-        <h3>Air Jordan 5 Retro Og Masculino</h3>
-        <p>R$ 1.099,99</p>
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="shop-head">
+          <div>
+            <p class="eyebrow">Catálogo</p>
+            <h2>Todos os tênis <small id="contagem"></small></h2>
+          </div>
+          <div class="shop-tools">
+            <div class="chips" id="filtros" role="group" aria-label="Filtrar por marca"></div>
+            <label class="sort">Ordenar
+              <select id="ordem">
+                <option value="destaque">Destaques</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+                <option value="nome">Nome (A–Z)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="grid" id="grade"></div>
       </div>
-      
-      <div class="produto">
-        <img src="img/adidas-yeezy-boost-350-v2-beluga-2-0-novo-1-tgxa1d9tpf-removebg-preview.png" alt="Sneaker 4" />
-        <h3>Adidas Yeezy Boost 350 V2 Beluga 2.0 </h3>
-        <p>R$ 3.393,00 </p>
-      </div>
+    </section>
 
-      <!-- Segunda fileira -->
-      <div class="produto">
-        <img src="img/dunk-low-panda-removebg-preview.png" alt="Sneaker 5" />
-        <h3>Dunk Low Retro Panda Masculino</h3>
-        <p>R$ 899,99</p>
+    <section class="section section--dark">
+      <div class="container promo reveal">
+        <div>
+          <p class="eyebrow eyebrow--light">Em movimento</p>
+          <h2>Veja os tênis de perto</h2>
+          <p>Vídeos dos modelos mais procurados, do Air Force 1 ao Yeezy.</p>
+          <a href="videos.html" class="btn btn--light">Assistir aos vídeos</a>
+        </div>
+        <img src="img/produtos/air-jordan-1-high.png" alt="Air Jordan 1 Retro High OG" loading="lazy">
       </div>
-      <div class="produto">
-        <img src="img/nike-dunk_1-removebg-preview.png" alt="Sneaker 6" />
-        <h3>Nike SB Dunk Low Pro</h3>
-        <p>R$ 949,99</p>
-      </div>
-      <div class="produto">
-        <img src="img/jordan-4-whit_1-removebg-preview.png" alt="Sneaker 7" />
-        <h3>Air Jordan 4 OG White Cement</h3>
-        <p>R$ 1.799,99</p>
-      </div>
-      <div class="produto">
-        <img src="img/new balance 550.jpg" alt="Sneaker 8" />
-        <h3>New Balance 550 Masculino</h3>
-        <p>R$ 849,99</p>
+    </section>
+
+    <section class="section">
+      <div class="container perks-row">
+        <div class="reveal"><i class="fa-solid fa-truck-fast"></i><h3>Frete grátis</h3><p>Em compras acima de R$ 499.</p></div>
+        <div class="reveal"><i class="fa-solid fa-credit-card"></i><h3>10x sem juros</h3><p>Em todos os modelos.</p></div>
+        <div class="reveal"><i class="fa-solid fa-rotate-left"></i><h3>Troca fácil</h3><p>Primeira troca grátis em até 30 dias.</p></div>
+        <div class="reveal"><i class="fa-solid fa-certificate"></i><h3>100% original</h3><p>Todo par com nota fiscal.</p></div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p><a href="#top" class="back-to-top">Ir para o topo ↑</a></p>
-    <p><strong>Desenvolvido por Lucas da Costa Ferreira - 2025</strong></p>
-    <p>© 2025 Lucas da Costa Ferreira. Todos os direitos reservados.</p>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-him.png" alt="HIM!" width="120" height="50" loading="lazy">
+        <p>Sneakers para quem vive com atitude.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <ul>
+          <li><a href="index.html#catalogo">Todos os tênis</a></li>
+          <li><a href="produto.html?id=air-force-1">Air Force 1</a></li>
+          <li><a href="produto.html?id=dunk-low-panda">Dunk Low Panda</a></li>
+          <li><a href="videos.html">Vídeos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>A marca</h3>
+        <ul>
+          <li><a href="historia.html">História</a></li>
+          <li><a href="trabalhe-conosco.html">Trabalhe conosco</a></li>
+          <li><a href="quem-somos.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Siga</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/luca.coxta/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@luca.coxta" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/lucacoxta/him-sneakers" target="_blank" rel="noopener noreferrer" aria-label="Código no GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> HIM! Sneakers · loja fictícia criada para estudo</span>
+      <span>Desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas da Costa Ferreira</a></span>
+    </div>
   </footer>
+
+  <aside class="cart" id="carrinho" aria-hidden="true" aria-label="Carrinho">
+    <div class="cart__backdrop" data-close-cart></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Seu carrinho</h2>
+        <button type="button" class="icon-btn cart__close" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <ul class="cart__list" id="carrinho-lista"></ul>
+      <footer class="cart__foot">
+        <div class="cart__total"><span>Total</span><strong id="carrinho-total">R$ 0,00</strong></div>
+        <button type="button" class="btn btn--dark btn--full" id="carrinho-finalizar">Finalizar compra</button>
+        <p class="cart__aviso" id="carrinho-aviso" hidden>Esta é uma loja fictícia, feita como projeto de estudo. Nenhuma compra é realizada.</p>
+      </footer>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/produtos.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>
