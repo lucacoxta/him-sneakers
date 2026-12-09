@@ -4,7 +4,7 @@ Loja virtual fictícia de sneakers inspirada na cultura urbana. Tem catálogo co
 
 > **Projeto final da disciplina de Programação Web Front-end**, do curso de Engenharia de Software da UTFPR Cornélio Procópio. A HIM! não é uma loja real e nenhuma compra é feita.
 
-**Acesse:** https://lucacoxta.github.io/him-sneakers/
+**[Visitar site ↗](https://lucacoxta.github.io/him-sneakers/)**
 
 ![Página inicial da loja HIM! Sneakers](docs/preview.jpg)
 
