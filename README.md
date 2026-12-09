@@ -1,72 +1,48 @@
+# HIM!® Sneakers
 
-# HIM! Sneakers
+Site de uma marca de sneakers inspirada na cultura urbana. Apresenta uma seleção de tênis com imagens e preços, além de páginas sobre a marca, vídeos, contato e oportunidades de trabalho.
 
-![HIM! Logo](img/HIM!.png)
+**Acesse:** https://lucacoxta.github.io/ProjetoSiteFrontEnd/
 
-## 📌 Descrição
+![Página inicial da loja HIM! Sneakers](docs/preview.jpg)
 
-**HIM!** é um site inspirado na cultura urbana e na autenticidade dos sneakers. O projeto oferece uma experiência moderna para quem quer expressar personalidade através do estilo e da moda urbana.
+## Páginas
 
-O site apresenta uma seleção exclusiva de sneakers, além de páginas informativas como vídeos, contato, oportunidades de trabalho e a história da marca.
+| Página | Conteúdo |
+|---|---|
+| `index.html` | Loja, com o catálogo de produtos e preços |
+| `produto-airforce1.html` | Detalhes do produto |
+| `videos.html` | Vídeos da marca |
+| `quem-somos.html` | Contato |
+| `trabalhe-conosco.html` | Oportunidades de trabalho |
+| `historia.html` | A história da marca |
 
----
+## Funcionalidades
 
-## 🚀 Funcionalidades
+- Catálogo de produtos com imagens e preços
+- Página de detalhes do produto
+- Navegação por menu superior em todas as páginas
+- Layout responsivo e identidade visual própria
 
-- 🛒 Catálogo de produtos com imagens e preços  
-- 🔎 Navegação fácil e intuitiva  
-- 📱 Design responsivo e limpo  
-- 📄 Páginas: Shop, Videos, Contact, Work With Us e History  
-- 🏢 Conteúdo institucional sobre a marca  
+## Tecnologias
 
----
+- HTML5
+- CSS3
+- GitHub Pages
 
-## 🛠 Tecnologias Utilizadas
+## Como rodar
 
-- HTML 
-- CSS 
-
----
-
-## 📁 Estrutura do Projeto
-
-```
-/img                     # Imagens usadas no site
-/index.html              # Página principal (Shop)
-/videos.html             # Página de vídeos
-/quem-somos.html         # Página de contato
-/trabalhe-conosco.html   # Página de oportunidades de trabalho
-/historia.html           # Página com a história da marca
-/style.css               # Estilos CSS
+```bash
+git clone https://github.com/lucacoxta/ProjetoSiteFrontEnd.git
 ```
 
----
+Depois, abra o `index.html` no navegador.
 
-## ▶️ Como Executar
+## Autor
 
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/lucacoxta/ProjetoSiteFrontEnd
-   ```
+**Lucas da Costa Ferreira**
+[Portfólio](https://lucacoxta.github.io) · [LinkedIn](https://www.linkedin.com/in/lucasdacostaferreira/)
 
-2. Abra o arquivo `index.html` no seu navegador preferido.
+## Licença
 
-3. Navegue usando o menu superior para explorar as páginas.
-
-🔗 Acesse via GitHub Pages:  
-[https://lucacoxta.github.io/ProjetoSiteFrontEnd/](https://lucacoxta.github.io/ProjetoSiteFrontEnd/)
-
----
-
-## 👤 Autor
-
-**Lucas da Costa Ferreira**  
-📧 Email: [lucascostaferreira@alunos.utfpr.edu.br](mailto:lucascostaferreira@alunos.utfpr.edu.br)  
-© 2025 Lucas da Costa Ferreira
-
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob a licença MIT.  
-Consulte o arquivo `LICENSE` para mais informações.
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
